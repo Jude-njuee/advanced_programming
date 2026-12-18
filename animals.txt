@@ -1,0 +1,4 @@
+Bella,Cow,4,455.5
+Woolly,Sheep,2,60.5
+Clucky,Chicken,1,2.1
+Dolly,Sheep,3,58.0
